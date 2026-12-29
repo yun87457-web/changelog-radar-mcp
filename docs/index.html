@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChangelogRadar: SaaS Changelog &amp; GitHub Releases Momentum</title>
+<meta name="description" content="Inspect dated /changelog entries, RSS/Atom feeds, GitHub Releases, and 0-100 release momentum scores in pure Go.">
+<link rel="canonical" href="https://yun87457-web.github.io/changelog-radar-mcp/">
+<style>
+  :root { --bg: #F7F5F0; --card: #FFFFFF; --ink: #1A1D1B; --muted: #5C615E; --line: #CFCBC0; --accent: #1B4D3E; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; line-height: 1.55; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 40px 24px 64px; }
+  h1 { font-family: Georgia, serif; font-size: 34px; margin: 0 0 8px; }
+  .kicker { font-family: "SF Mono", Menlo, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent); padding: 20px; margin: 20px 0; }
+  pre { background: #161B18; color: #EFF3F0; padding: 14px; border-radius: 6px; overflow-x: auto; font-family: "SF Mono", Menlo, monospace; font-size: 13px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(27,77,62,0.3); }
+  .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 20px; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">AdPulse Labs API #13</div>
+  <h1>ChangelogRadar: SaaS Releases &amp; Momentum</h1>
+  <p>Browserless Go extractor for SaaS /changelog, /releases, RSS 2.0 / Atom 1.0 feeds, and GitHub Releases with breaking-change, pricing, AI, and API category tags plus 0 to 100 release momentum scores.</p>
+  <div class="card">
+    <strong>REST Endpoints</strong>
+    <ul>
+      <li><code>GET /changelogs?target=linear.app</code> (also accepts <code>domain</code> alias)</li>
+      <li><code>GET /releases?target=vercel/next.js</code> (focused GitHub Releases &amp; feeds)</li>
+      <li><code>POST /mcp</code> (read-only discovery: <code>initialize</code>, <code>tools/list</code>)</li>
+    </ul>
+  </div>
+  <pre>npx -y changelog-radar-mcp</pre>
+  <div class="links">
+    <a href="https://apify.com/spiky_closet/changelog-radar-mcp">Apify Store ($0.35/1K, $0 start)</a>
+    <a href="https://glama.ai/mcp/connectors/io.github.yun87457-web/changelog-radar-mcp">Glama Connector</a>
+    <a href="https://api.openagentgateway.shop/openapi/changelog.openapi-3.0.3.json">OpenAPI 3.0.3</a>
+    <a href="https://yun87457-web.github.io/adpulse-mcp-servers/">All 13 APIs</a>
+  </div>
+</div>
+</body>
+</html>
